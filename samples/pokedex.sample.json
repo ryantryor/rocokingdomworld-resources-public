@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "number": "NO001",
+    "slug": "dimo",
+    "name": {
+      "en": "Dimo",
+      "zhHans": "迪莫",
+      "zhHant": "迪莫"
+    },
+    "types": ["Light"],
+    "totalStats": 450,
+    "pageUrl": "https://rocokingdomworld.org/pokedex/dimo"
+  },
+  {
+    "id": "2",
+    "number": "NO002",
+    "slug": "miaomiao",
+    "name": {
+      "en": "Miaomiao",
+      "zhHans": "喵喵",
+      "zhHant": "喵喵"
+    },
+    "types": ["Grass"],
+    "totalStats": 364,
+    "pageUrl": "https://rocokingdomworld.org/pokedex/miaomiao"
+  },
+  {
+    "id": "5",
+    "number": "NO005",
+    "slug": "huohua",
+    "name": {
+      "en": "Huohua",
+      "zhHans": "火花",
+      "zhHant": "火花"
+    },
+    "types": ["Fire"],
+    "totalStats": 430,
+    "pageUrl": "https://rocokingdomworld.org/pokedex/huohua"
+  }
+]
+

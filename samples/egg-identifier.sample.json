@@ -1,0 +1,27 @@
+[
+  {
+    "spiritSlug": "sample-spirit-a",
+    "name": "Sample Spirit A",
+    "egg": {
+      "size": "small",
+      "heightMin": 0.2,
+      "heightMax": 0.3,
+      "weightMin": 1.5,
+      "weightMax": 2.5
+    },
+    "source": "schema sample only"
+  },
+  {
+    "spiritSlug": "sample-spirit-b",
+    "name": "Sample Spirit B",
+    "egg": {
+      "size": "medium",
+      "heightMin": 0.4,
+      "heightMax": 0.6,
+      "weightMin": 4.0,
+      "weightMax": 8.0
+    },
+    "source": "schema sample only"
+  }
+]
+

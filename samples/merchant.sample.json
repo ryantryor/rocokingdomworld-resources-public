@@ -1,0 +1,24 @@
+{
+  "status": "open",
+  "round": 3,
+  "timezone": "Asia/Shanghai",
+  "startedAt": "2026-05-21T08:00:00Z",
+  "nextRefreshAt": "2026-05-21T12:00:00Z",
+  "durationHours": 4,
+  "items": [
+    {
+      "name": "Sample Material",
+      "price": 500,
+      "limit": 100,
+      "category": "Material"
+    },
+    {
+      "name": "Sample Rare Item",
+      "price": 160000,
+      "limit": 3,
+      "category": "Rare Item"
+    }
+  ],
+  "source": "schema sample only"
+}
+

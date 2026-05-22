@@ -1,0 +1,23 @@
+[
+  {
+    "category": "Location",
+    "subcategory": "Shelter",
+    "name": "Sample Shelter",
+    "coordinates": {
+      "lat": 10.0,
+      "lng": 20.0
+    },
+    "notes": "Sample marker for schema documentation."
+  },
+  {
+    "category": "Resource",
+    "subcategory": "Gathering Point",
+    "name": "Sample Gathering Point",
+    "coordinates": {
+      "lat": -12.5,
+      "lng": 45.25
+    },
+    "notes": "Sample marker for schema documentation."
+  }
+]
+
